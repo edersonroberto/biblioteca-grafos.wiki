@@ -21,7 +21,7 @@
 
 **Grafo** - Classe responsável por abstrair um grafo. Contém uma lista de vértices, uma lista de arestas e uma matriz de adjacência.
 
-**Busca ** - Classe responsável por realizar uma busca em um grafo. Possui dois métodos: busca por largura e busca por profundidade.
+**Busca** - Classe responsável por realizar uma busca em um grafo. Possui dois métodos: busca por largura e busca por profundidade.
 
 **Busca por Largura** - recebe um grafo como parâmetro, a origem e o destino da busca. Utiliza o vértice origem como vértice atual (ponto de partida) e usa a matriz de adjacência para achar os vizinhos do vértice atual da função.  Em cada iteração o vértice atual é trocado até que o vértice vizinho seja encontrado ou todos os vértices tenham sido visitados.
 
