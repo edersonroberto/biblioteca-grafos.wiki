@@ -2,7 +2,7 @@
 
 ## Para Testar o Projeto:
 
-**Eclipse Luna ** - o eclipse precisa ter o maven e o github instalados como plugins. O eclipse luna já vem com ambos não sendo necessário a instalação.
+**Eclipse Luna** - o eclipse precisa ter o maven e o github instalados como plugins. O eclipse luna já vem com ambos não sendo necessário a instalação.
 
 **Apache Tomcat** - O tomcat será necessário para rodar o projeto web.
 
@@ -34,6 +34,6 @@ Menor Caminho: recebe um grafo como parâmetro, a origem e o destino da busca. U
 
 **Árvore geradora mínima** - Utiliza a lista de arestas para esse método. Cria uma lista de visitados e adiciona os vértices da arvore a medida que o método é executado. Faz esse loop até que a lista de visitados tenha o mesmo tamanho que a lista de vértices do grafo, isso é feito para garantir que todos os vértices do grafo estejam na arvore.
 
-**Kruskal ** - Classe responsável por implementar o método para descobrir a arvore gerado mínima de um grafo, utilizando o algoritmo de Kruskal. 
+**Kruskal** - Classe responsável por implementar o método para descobrir a arvore gerado mínima de um grafo, utilizando o algoritmo de Kruskal. 
 
-**Distância ** - Classe responsável por calcular a distância de caminho. O método os vértices do caminho e calcula a distância entre o primeiro vértice e o ultimo passando por todos os vértices do caminho determinado.   
+**Distância** - Classe responsável por calcular a distância de caminho. O método os vértices do caminho e calcula a distância entre o primeiro vértice e o ultimo passando por todos os vértices do caminho determinado.   
