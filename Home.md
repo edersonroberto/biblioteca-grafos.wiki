@@ -39,5 +39,7 @@ Menor Caminho: recebe um grafo como parâmetro, a origem e o destino da busca. U
 **Distância** - Classe responsável por calcular a distância de caminho. O método os vértices do caminho e calcula a distância entre o primeiro vértice e o ultimo passando por todos os vértices do caminho determinado.   
 
 **Arbor js** - Biblioteca em jquery utilizada para visualização de grafos.
-[Biblioteca Arbor no GitHub](ttps://github.com/samizdatco/arbor) 
+
+[Biblioteca Arbor no GitHub](ttps://github.com/samizdatco/arbor)
+
 [Demonstração da Biblioteca no Site Oficial](http://arborjs.org/)
