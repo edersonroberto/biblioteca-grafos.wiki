@@ -1,5 +1,16 @@
 # Biblioteca de Grafos - Disciplina Teoria da Computação
 
+## Sobre o projeto:
+
+Nesse projeto foi implementado uma biblioteca para teoria de grafos, contendo estruturas de dados e algoritmos para representar e processar grafos. A biblioteca implementada possui as seguintes funcionalidades relacionadas abaixo, de forma fácil e prática para que possa ser utilizada por outros desenvolvedores:
+* Representação de grafos direcionados ou não, com peso ou não;
+* Implementação dos algoritmos:
+   * Cálculo da distância de uma rota;
+   * Busca em profundidade e busca em largura;
+   * Algoritmo de Dijkstra para encontrar o menor caminho de um vértice para os demais vértices;
+   * Algoritmos de Prim e Kruskal para obtenção de árvore/floresta geradora mínima.
+
+
 ## Para Rodar o Projeto:
 
 **Eclipse Luna** - o eclipse precisa ter o maven e o github instalados como plugins. O eclipse luna já vem com ambos não sendo necessário a instalação.
