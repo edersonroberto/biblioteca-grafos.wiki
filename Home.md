@@ -40,6 +40,6 @@ Menor Caminho: recebe um grafo como parâmetro, a origem e o destino da busca. U
 
 **Arbor js** - Biblioteca em jquery utilizada para visualização de grafos.
 
-[Biblioteca Arbor no GitHub](ttps://github.com/samizdatco/arbor)
+[Biblioteca Arbor no GitHub](https://github.com/samizdatco/arbor)
 
 [Demonstração da Biblioteca no Site Oficial](http://arborjs.org/)
